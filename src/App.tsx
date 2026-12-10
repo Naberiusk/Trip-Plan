@@ -25,8 +25,8 @@ import {
   type SheetSnap,
 } from './components/MobileBottomSheet';
 
-const PLAN_ASSET_URL = '/assets/aistudio/plan_54b2ab66.json';
-const LOCATIONS_ASSET_URL = '/assets/aistudio/locations_497980ca.json';
+const PLAN_ASSET_URL = `${import.meta.env.BASE_URL}assets/aistudio/plan_54b2ab66.json`;
+const LOCATIONS_ASSET_URL = `${import.meta.env.BASE_URL}assets/aistudio/locations_497980ca.json`;
 const SOUVENIR_STORAGE_KEY = 'shanghai_trip_2026_souvenirs_v1';
 
 const DAY_OPTIONS: Array<{ value: SelectedDayView; label: string; shortLabel: string }> = [
