@@ -1,0 +1,851 @@
+{
+  "city": "Shanghai",
+  "amap_city_code": "310000",
+  "coordinate_system": "GCJ-02",
+  "accommodation": {
+    "place_id": "weiting_hotel",
+    "name": "Weiting Hotel",
+    "chinese_name": "唯庭酒店(上海第九人民医院世博会博物馆地铁站店)",
+    "location": "805 Quxi Rd., Huangpu District, Shanghai",
+    "chinese_address": "上海市黄浦区瞿溪路805号",
+    "lat": 31.199,
+    "lng": 121.4742,
+    "amap_url": "https://uri.amap.com/search?keyword=唯庭酒店%20瞿溪路805号&city=310000"
+  },
+  "anytime_drinks": [
+    {
+      "name": "Ah Ma Shou Zuo",
+      "chinese_name": "阿嬷手作",
+      "note": "ชาอาม่า - แนะนำสั่งล่วงหน้าผ่าน WeChat Mini Program",
+      "amap_url": "https://uri.amap.com/search?keyword=阿嬷手作&city=310000"
+    },
+    {
+      "name": "Hey Tea",
+      "chinese_name": "喜茶",
+      "note": "ชาผลไม้/ชานม มีหลายสาขา",
+      "amap_url": "https://uri.amap.com/search?keyword=喜茶&city=310000"
+    },
+    {
+      "name": "Manner Coffee",
+      "chinese_name": "Manner Coffee",
+      "note": "กาแฟหลายสาขา ราคาดี",
+      "amap_url": "https://uri.amap.com/search?keyword=Manner%20Coffee&city=310000"
+    }
+  ],
+  "places": [
+    {
+      "id": "pvg_airport",
+      "name": "Pudong International Airport (PVG)",
+      "chinese_name": "上海浦东国际机场",
+      "category": "transport",
+      "days": [
+        1,
+        2,
+        7
+      ],
+      "address": "Pudong New Area, Shanghai",
+      "lat": 31.1443,
+      "lng": 121.8083,
+      "notes": "สนามบินหลักสำหรับขาเข้าและขาออก สามารถเข้าเมืองด้วย Didi, Metro สาย 2 หรือ Maglev",
+      "amap_url": "https://uri.amap.com/search?keyword=上海浦东国际机场&city=310000"
+    },
+    {
+      "id": "weiting_hotel",
+      "name": "Weiting Hotel (Quxi Rd.)",
+      "chinese_name": "唯庭酒店(上海第九人民医院世博会博物馆地铁站店)",
+      "category": "hotel",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "address": "805 Quxi Rd., Huangpu District, Shanghai (上海市黄浦区瞿溪路805号)",
+      "lat": 31.199,
+      "lng": 121.4742,
+      "notes": "ที่พักหลักตลอดทริป เช็คอินหลัง 14:00 น. เช็คเอาต์ก่อน 12:00 น. ฝากกระเป๋าฟรี",
+      "amap_url": "https://uri.amap.com/search?keyword=唯庭酒店%20瞿溪路805号&city=310000"
+    },
+    {
+      "id": "east_nanjing_rd",
+      "name": "East Nanjing Road",
+      "chinese_name": "南京东路步行街",
+      "category": "landmark",
+      "days": [
+        1
+      ],
+      "address": "Nanjing East Rd., Huangpu District, Shanghai",
+      "lat": 31.2381,
+      "lng": 121.4806,
+      "notes": "ถนนคนเดินช้อปปิ้งสายหลัก เชื่อมตรงไปยัง The Bund",
+      "amap_url": "https://uri.amap.com/search?keyword=南京东路步行街&city=310000"
+    },
+    {
+      "id": "holiland",
+      "name": "Holiland (好利来)",
+      "chinese_name": "好利来(南京东路店)",
+      "category": "shopping",
+      "days": [
+        1,
+        7
+      ],
+      "address": "Nanjing East Rd. / Multiple branches in Shanghai",
+      "lat": 31.2369,
+      "lng": 121.4775,
+      "notes": "ร้านขนมและชีสเค้กชื่อดัง เหมาะซื้อทานเล่นและเป็นของฝาก",
+      "amap_url": "https://uri.amap.com/search?keyword=好利来&city=310000"
+    },
+    {
+      "id": "shen_da_cheng",
+      "name": "Shen Da Cheng",
+      "chinese_name": "沈大成(南京东路店)",
+      "category": "food",
+      "days": [
+        1
+      ],
+      "address": "636 Nanjing East Rd., Huangpu District, Shanghai (南京东路636号)",
+      "lat": 31.2364,
+      "lng": 121.4789,
+      "notes": "ร้านขนมจีนดั้งเดิมชื่อดัง แป้งนุ่ม ไส้ถั่วแดง/งาดำ",
+      "amap_url": "https://uri.amap.com/search?keyword=沈大成%20南京东路&city=310000"
+    },
+    {
+      "id": "the_bund",
+      "name": "The Bund",
+      "chinese_name": "外滩",
+      "category": "landmark",
+      "days": [
+        1,
+        4
+      ],
+      "address": "Zhongshan East 1st Rd., Huangpu District, Shanghai",
+      "lat": 31.24,
+      "lng": 121.4903,
+      "notes": "จุดชมวิวริมแม่น้ำหวงผู่และหอไข่มุก เปิดไฟช่วง 18:00-22:00 น.",
+      "amap_url": "https://uri.amap.com/search?keyword=外滩&city=310000"
+    },
+    {
+      "id": "christkindlmarkt",
+      "name": "Christkindlmarkt on the Bund",
+      "chinese_name": "外滩源暖冬嘉年华 圣诞集市",
+      "category": "landmark",
+      "days": [
+        1,
+        4
+      ],
+      "address": "Yuanmingyuan Rd. (RockBund), Huangpu District, Shanghai (圆明园路步行街)",
+      "lat": 31.2425,
+      "lng": 121.4878,
+      "notes": "ตลาดคริสต์มาสสไตล์เยอรมันย่าน Rock Bund ควรเช็คจองบัตรเข้างานล่วงหน้าใน WeChat",
+      "amap_url": "https://uri.amap.com/search?keyword=洛克外滩源%20圆明园路&city=310000"
+    },
+    {
+      "id": "wukang_rd",
+      "name": "Wukang Road / Wukang Mansion",
+      "chinese_name": "武康大楼 / 武康路",
+      "category": "landmark",
+      "days": [
+        2
+      ],
+      "address": "1850 Huaihai Middle Rd., Xuhui District, Shanghai (淮海中路1850号)",
+      "lat": 31.2063,
+      "lng": 121.4366,
+      "notes": "แลนด์มาร์คตึกหัวมุมสไตล์ยุโรป จุดเริ่มต้นรูทเดินชิลย่าน Xuhui",
+      "amap_url": "https://uri.amap.com/search?keyword=武康大楼&city=310000"
+    },
+    {
+      "id": "anfu_rd",
+      "name": "Anfu Road",
+      "chinese_name": "安福路",
+      "category": "landmark",
+      "days": [
+        2
+      ],
+      "address": "Anfu Rd., Xuhui District, Shanghai",
+      "lat": 31.213,
+      "lng": 121.4418,
+      "notes": "ถนนสายแฟชั่น คาเฟ่ และร้านไลฟ์สไตล์ยอดฮิตของเซี่ยงไฮ้",
+      "amap_url": "https://uri.amap.com/search?keyword=安福路&city=310000"
+    },
+    {
+      "id": "taiyuan_rd",
+      "name": "Taiyuan Road",
+      "chinese_name": "太原路",
+      "category": "landmark",
+      "days": [
+        2,
+        5
+      ],
+      "address": "Taiyuan Rd., Xuhui District, Shanghai",
+      "lat": 31.2065,
+      "lng": 121.4545,
+      "notes": "โซนคาเฟ่ Specialty ดังๆ อย่าง Captain George และ O.P.S. Coffee",
+      "amap_url": "https://uri.amap.com/search?keyword=太原路&city=310000"
+    },
+    {
+      "id": "captain_george",
+      "name": "Captain George (Flavor Museum)",
+      "chinese_name": "乔治队长风味博物馆(太原路店)",
+      "category": "cafe",
+      "days": [
+        1,
+        2
+      ],
+      "address": "236 Taiyuan Rd., Xuhui District, Shanghai (太原路236号)",
+      "lat": 31.206,
+      "lng": 121.4545,
+      "notes": "ร้านกาแฟ Specialty ชื่อดัง เปิด 10:00–19:00 น.",
+      "amap_url": "https://uri.amap.com/search?keyword=乔治队长%20太原路236号&city=310000"
+    },
+    {
+      "id": "cubic3_dirty",
+      "name": "Mahlkonig Dirty / CUBIC 3 (-86°C Dirty)",
+      "chinese_name": "CUBIC 3 咖啡(永康路店)",
+      "category": "cafe",
+      "days": [
+        2
+      ],
+      "address": "58 Yongkang Rd., Xuhui District, Shanghai (永康路58号)",
+      "lat": 31.2101,
+      "lng": 121.456,
+      "notes": "ร้านกาแฟ Dirty แก้วแช่เย็นจัด -86°C ชื่อดังย่าน Xuhui เปิด 08:00–20:00 น.",
+      "amap_url": "https://uri.amap.com/search?keyword=CUBIC%203%20永康路58号&city=310000"
+    },
+    {
+      "id": "rac_bar",
+      "name": "RAC Coffee & Bar",
+      "chinese_name": "RAC BAR(安福路店)",
+      "category": "cafe",
+      "days": [
+        2
+      ],
+      "address": "322 Anfu Rd., Xuhui District, Shanghai (安福路322号)",
+      "lat": 31.2119,
+      "lng": 121.4408,
+      "notes": "คาเฟ่และร้าน Brunch ยอดฮิตบนถนน Anfu Rd.",
+      "amap_url": "https://uri.amap.com/search?keyword=RAC%20BAR%20安福路&city=310000"
+    },
+    {
+      "id": "gathering_cafe",
+      "name": "Gathering Cafe",
+      "chinese_name": "集雅GATHERING咖啡(五原路店)",
+      "category": "cafe",
+      "days": [
+        2
+      ],
+      "address": "263 Wuyuan Rd., Xuhui District, Shanghai (五原路263号)",
+      "lat": 31.2116,
+      "lng": 121.4439,
+      "notes": "คาเฟ่วิลล่าเก่าบรรยากาศสงบ ใกล้ถนน Wukang/Anfu เปิด 10:30–18:00 น.",
+      "amap_url": "https://uri.amap.com/search?keyword=集雅GATHERING%20五原路263号&city=310000"
+    },
+    {
+      "id": "harman_coffee",
+      "name": "HARMAY (formerly listed as Harman Coffee)",
+      "chinese_name": "HARMAY话梅(武康路店)",
+      "category": "cafe",
+      "days": [
+        2
+      ],
+      "address": "55 Wukang Rd., Xuhui District, Shanghai (徐汇区武康路55号)",
+      "lat": 31.2061,
+      "lng": 121.4392,
+      "notes": "หมายเหตุ: ไม่มีร้านชื่อ Harman Coffee ถาวรในเซี่ยงไฮ้ คาดว่าหมายถึง HARMAY (话梅) สาขา Wukang Rd. 55 ซึ่งเป็นคอนเซ็ปต์สโตร์ชื่อดังในโซน Wukang/Anfu",
+      "amap_url": "https://uri.amap.com/search?keyword=HARMAY话梅%20武康路55号&city=310000"
+    },
+    {
+      "id": "nunu_donut",
+      "name": "nunu donut",
+      "chinese_name": "nunu donut 甜甜圈",
+      "category": "cafe",
+      "days": [
+        2
+      ],
+      "address": "358 Yongjia Rd., Xuhui District, Shanghai (徐汇区永嘉路358号)",
+      "lat": 31.2115,
+      "lng": 121.4582,
+      "notes": "ร้านโดนัทสไตล์น่ารัก",
+      "amap_url": "https://uri.amap.com/search?keyword=nunu%20donut%20永嘉路358号&city=310000"
+    },
+    {
+      "id": "pompi_tiramisu",
+      "name": "POMPI Tiramisu",
+      "chinese_name": "POMPI提拉米苏(吴江路店)",
+      "category": "cafe",
+      "days": [
+        2,
+        4
+      ],
+      "address": "248 Wujiang Rd., Jing'an District, Shanghai (静安区吴江路248号)",
+      "lat": 31.2298,
+      "lng": 121.4604,
+      "notes": "ร้านทีรามิสุชื่อดังจากอิตาลี (มีสาขาย่าน West Nanjing Rd. ด้วย)",
+      "amap_url": "https://uri.amap.com/search?keyword=POMPI提拉米苏%20吴江路248号&city=310000"
+    },
+    {
+      "id": "to_summer",
+      "name": "To Summer (观夏)",
+      "chinese_name": "观夏闲庭(湖南路店)",
+      "category": "shopping",
+      "days": [
+        2
+      ],
+      "address": "111 Hunan Rd., Xuhui District, Shanghai (湖南路111号)",
+      "lat": 31.2094,
+      "lng": 121.4404,
+      "notes": "แบรนด์น้ำหอมและเครื่องหอมหรูของจีนในบ้านสไตล์วิลล่าเก่า ใกล้ Wukang Rd.",
+      "amap_url": "https://uri.amap.com/search?keyword=观夏%20湖南路111号&city=310000"
+    },
+    {
+      "id": "juisy_juisy",
+      "name": "Juisy Juisy",
+      "chinese_name": "Juisy Juisy",
+      "category": "shopping",
+      "days": [
+        2,
+        3,
+        5
+      ],
+      "address": "Gate M Building 8 2F (西岸梦中心8栋2楼) & TX Huaihai 2F (淮海中路523号)",
+      "lat": 31.1595,
+      "lng": 121.4658,
+      "notes": "แฮนด์ครีมของฝากพร้อมพวงกุญแจ DIY แนะนำแวะสาขา Gate M (วันที่ 3) หรือ TX Huaihai (วันที่ 5)",
+      "amap_url": "https://uri.amap.com/search?keyword=Juisy%20Juisy%20西岸梦中心&city=310000"
+    },
+    {
+      "id": "ding_te_le_zhou",
+      "name": "Ding Te Le Zhou",
+      "chinese_name": "顶特勒粥面馆",
+      "category": "food",
+      "days": [
+        2
+      ],
+      "address": "No. 22, Lane 494, Middle Huaihai Rd., Huangpu District (淮海中路494弄22号)",
+      "lat": 31.2215,
+      "lng": 121.4665,
+      "notes": "ร้านโจ๊กและบะหมี่หมูทอดมิชลิน เปิด 24 ชม.",
+      "amap_url": "https://uri.amap.com/search?keyword=顶特勒粥面馆%20淮海中路&city=310000"
+    },
+    {
+      "id": "longhua_temple",
+      "name": "Longhua Temple",
+      "chinese_name": "龙华寺",
+      "category": "landmark",
+      "days": [
+        3
+      ],
+      "address": "2853 Longhua Rd., Xuhui District, Shanghai (龙华路2853号)",
+      "lat": 31.1725,
+      "lng": 121.4508,
+      "notes": "วัดเก่าแก่และใหญ่ที่สุดในเซี่ยงไฮ้ ขึ้นชื่อเรื่องไหว้พระขอพรและบะหมี่เจ",
+      "amap_url": "https://uri.amap.com/search?keyword=龙华寺&city=310000"
+    },
+    {
+      "id": "xiao_taoyuan",
+      "name": "Xiao Taoyuan",
+      "chinese_name": "小桃园·豆浆油条(复兴中路店)",
+      "category": "food",
+      "days": [
+        3
+      ],
+      "address": "1251 Fuxing Middle Rd., Xuhui District, Shanghai (徐汇区复兴中路1251号)",
+      "lat": 31.2188,
+      "lng": 121.4641,
+      "notes": "ร้านอาหารเช้าสไตล์จีน ปาท่องโก๋ น้ำเต้าหู้ และบะหมี่ (หมายเหตุ: สาขาอยู่โซน Fuxing Middle Rd. เขต Xuhui ห่างจากวัด Longhua ประมาณ 4-5 กม.)",
+      "amap_url": "https://uri.amap.com/search?keyword=小桃园%20复兴中路1251号&city=310000"
+    },
+    {
+      "id": "long_museum",
+      "name": "LONG MUSEUM (West Bund)",
+      "chinese_name": "龙美术馆(西岸馆)",
+      "category": "landmark",
+      "days": [
+        3
+      ],
+      "address": "3398 Longteng Ave., Xuhui District, Shanghai (龙腾大道3398号)",
+      "lat": 31.184,
+      "lng": 121.4648,
+      "notes": "พิพิธภัณฑ์ศิลปะร่วมสมัยริมแม่น้ำ สถาปัตยกรรมคอนกรีตโดดเด่น",
+      "amap_url": "https://uri.amap.com/search?keyword=龙美术馆西岸馆&city=310000"
+    },
+    {
+      "id": "qiantan_sifang_city",
+      "name": "Qiantan Sifang City",
+      "chinese_name": "前滩四方城",
+      "category": "landmark",
+      "days": [
+        3
+      ],
+      "address": "Qiantan, Pudong New Area, Shanghai (浦东新区前滩四方城)",
+      "lat": 31.1512,
+      "lng": 121.4795,
+      "notes": "จุดถ่ายรูป 'บันไดมังกรแดง' (บันไดวนสีแดง) อยู่ชั้น 3 โซน Semi-Outdoor เข้าฟรี",
+      "amap_url": "https://uri.amap.com/search?keyword=前滩四方城&city=310000"
+    },
+    {
+      "id": "gate_m",
+      "name": "Gate M (West Bund Dream Center)",
+      "chinese_name": "Gate M 西岸梦中心",
+      "category": "shopping",
+      "days": [
+        3
+      ],
+      "address": "2266 Longteng Ave., Xuhui District, Shanghai (龙腾大道2266号)",
+      "lat": 31.1595,
+      "lng": 121.4658,
+      "notes": "คอมมูนิตี้มอลล์ริมน้ำสุดฮิป รวมร้านแฟชั่น คาเฟ่ และ Juisy Juisy (ตึก 8 ชั้น 2)",
+      "amap_url": "https://uri.amap.com/search?keyword=西岸梦中心&city=310000"
+    },
+    {
+      "id": "north_bund_greenland",
+      "name": "North Bund Greenland",
+      "chinese_name": "北外滩滨江绿地",
+      "category": "landmark",
+      "days": [
+        3
+      ],
+      "address": "Dongdaming Rd., Hongkou District, Shanghai (虹口区东大名路)",
+      "lat": 31.251,
+      "lng": 121.4925,
+      "notes": "จุดถ่ายรูปสกายไลน์ Lujiazui และโดมไข่เงินริมน้ำ คนน้อยกว่า The Bund",
+      "amap_url": "https://uri.amap.com/search?keyword=北外滩滨江绿地&city=310000"
+    },
+    {
+      "id": "rock_bund",
+      "name": "Rock Bund",
+      "chinese_name": "洛克·外滩源",
+      "category": "landmark",
+      "days": [
+        3
+      ],
+      "address": "Yuanmingyuan Rd., Huangpu District, Shanghai (黄浦区圆明园路)",
+      "lat": 31.2425,
+      "lng": 121.4878,
+      "notes": "ย่านอาคารอิฐแดงสไตล์ยุโรปสุดคลาสสิก",
+      "amap_url": "https://uri.amap.com/search?keyword=洛克外滩源&city=310000"
+    },
+    {
+      "id": "bund_city_hall",
+      "name": "The Bund City Hall Plaza",
+      "chinese_name": "外滩·老市府",
+      "category": "landmark",
+      "days": [
+        3
+      ],
+      "address": "193 Hankou Rd. / 215 Jiangxi Middle Rd., Huangpu District, Shanghai (汉口路193号 / 江西中路215号)",
+      "lat": 31.2365,
+      "lng": 121.4868,
+      "notes": "อาคารศาลาว่าการเก่าสไตล์นีโอคลาสสิกที่รีโนเวทใหม่ ถ่ายรูปสวยมาก",
+      "amap_url": "https://uri.amap.com/search?keyword=外滩老市府%20汉口路193号&city=310000"
+    },
+    {
+      "id": "xie_san_bao",
+      "name": "Xie San Bao",
+      "chinese_name": "蟹叁寳(南京东路店)",
+      "category": "food",
+      "days": [
+        3
+      ],
+      "address": "661 Hankou Rd., Huangpu District, Shanghai (黄浦区汉口路661号)",
+      "lat": 31.2365,
+      "lng": 121.478,
+      "notes": "ร้านบะหมี่มันปู/ข้าวมันปูชื่อดัง แนะนำกดคิวล่วงหน้าใน WeChat",
+      "amap_url": "https://uri.amap.com/search?keyword=蟹叁寳%20汉口路661号&city=310000"
+    },
+    {
+      "id": "fei_da_chu",
+      "name": "Fei Da Chu (Fei Fei Da Shu)",
+      "chinese_name": "费大厨辣椒炒肉(人广来福士店)",
+      "category": "food",
+      "days": [
+        3
+      ],
+      "address": "7F Raffles City, 268 Xizang Middle Rd., Huangpu District, Shanghai (西藏中路268号来福士广场7楼)",
+      "lat": 31.2326,
+      "lng": 121.4766,
+      "notes": "ร้านหมูผัดพริกหยวกสไตล์หูหนานยอดฮิต ควรกดคิวล่วงหน้า",
+      "amap_url": "https://uri.amap.com/search?keyword=费大厨辣椒炒肉%20来福士广场&city=310000"
+    },
+    {
+      "id": "dong_tai_xiang",
+      "name": "Dong Tai Xiang",
+      "chinese_name": "东泰祥生煎馆(重庆北路店)",
+      "category": "food",
+      "days": [
+        4
+      ],
+      "address": "188 Chongqing North Rd., Huangpu District, Shanghai (黄浦区重庆北路188号)",
+      "lat": 31.2262,
+      "lng": 121.4702,
+      "notes": "ร้านซาลาเปาทอด (Shengjian) และเกี๊ยวน้ำเจ้าดัง ใกล้โซน Natural History Museum",
+      "amap_url": "https://uri.amap.com/search?keyword=东泰祥生煎馆%20重庆北路188号&city=310000"
+    },
+    {
+      "id": "natural_history_museum",
+      "name": "Shanghai Natural History Museum",
+      "chinese_name": "上海自然博物馆",
+      "category": "landmark",
+      "days": [
+        4
+      ],
+      "address": "510 Beijing West Rd., Jing'an District, Shanghai (北京西路510号)",
+      "lat": 31.2368,
+      "lng": 121.4622,
+      "notes": "พิพิธภัณฑ์ธรรมชาติวิทยาขนาดใหญ่ (ต้องจองตั๋วล่วงหน้า)",
+      "amap_url": "https://uri.amap.com/search?keyword=上海自然博物馆&city=310000"
+    },
+    {
+      "id": "west_nanjing_rd",
+      "name": "West Nanjing Road",
+      "chinese_name": "南京西路",
+      "category": "landmark",
+      "days": [
+        4
+      ],
+      "address": "Nanjing West Rd., Jing'an District, Shanghai",
+      "lat": 31.2298,
+      "lng": 121.4602,
+      "notes": "ย่านช้อปปิ้งและแฟล็กชิปสโตร์ระดับไฮเอนด์",
+      "amap_url": "https://uri.amap.com/search?keyword=南京西路&city=310000"
+    },
+    {
+      "id": "zhang_yuan",
+      "name": "Zhang Yuan",
+      "chinese_name": "张园",
+      "category": "landmark",
+      "days": [
+        4
+      ],
+      "address": "Lane 588 Weihai Rd., Jing'an District, Shanghai (威海路588弄)",
+      "lat": 31.2286,
+      "lng": 121.4596,
+      "notes": "กลุ่มอาคาร Shikumen เก่าแก่ที่รีโนเวทเป็นพื้นที่แบรนด์หรูและมุมถ่ายรูปสวย",
+      "amap_url": "https://uri.amap.com/search?keyword=张园%20静安区&city=310000"
+    },
+    {
+      "id": "arcteryx_museum",
+      "name": "Arc'teryx Global Flagship (Arc'teryx Museum)",
+      "chinese_name": "始祖鸟博物馆(南京西路店)",
+      "category": "shopping",
+      "days": [
+        4
+      ],
+      "address": "1F-4F, North Annex Bldg, 1717 Nanjing West Rd., Jing'an District (南京西路1717号)",
+      "lat": 31.2216,
+      "lng": 121.4448,
+      "notes": "แฟล็กชิปสโตร์ Arc'teryx 4 ชั้นที่ใหญ่ที่สุดในโลก",
+      "amap_url": "https://uri.amap.com/search?keyword=始祖鸟博物馆%20南京西路1717号&city=310000"
+    },
+    {
+      "id": "lai_lai_xiaolong",
+      "name": "Lai Lai Xiaolong",
+      "chinese_name": "莱莱小笼·乔艾",
+      "category": "food",
+      "days": [
+        4
+      ],
+      "address": "506 Tianjin Rd., Huangpu District, Shanghai (天津路506号)",
+      "lat": 31.2375,
+      "lng": 121.477,
+      "notes": "เสี่ยวหลงเปามันปูมิชลิน บิบ กูร์มองด์",
+      "amap_url": "https://uri.amap.com/search?keyword=莱莱小笼&city=310000"
+    },
+    {
+      "id": "metal_hands",
+      "name": "Metal Hands Coffee",
+      "chinese_name": "Metal Hands 铁手咖啡制造局(永嘉路店)",
+      "category": "cafe",
+      "days": [
+        4
+      ],
+      "address": "37 Yongjia Rd., Huangpu District, Shanghai (黄浦区永嘉路37号)",
+      "lat": 31.2148,
+      "lng": 121.4705,
+      "notes": "ร้านกาแฟ Specialty ชื่อดังสไตล์อินดัสเทรียล",
+      "amap_url": "https://uri.amap.com/search?keyword=铁手咖啡制造局%20永嘉路37号&city=310000"
+    },
+    {
+      "id": "wow_colour",
+      "name": "WOW COLOUR",
+      "chinese_name": "WOW COLOUR(南京东路悦荟店)",
+      "category": "shopping",
+      "days": [
+        4
+      ],
+      "address": "3F Mosaic Mall, 353 Nanjing East Rd., Huangpu District, Shanghai (南京东路353号悦荟广场3楼)",
+      "lat": 31.2368,
+      "lng": 121.484,
+      "notes": "ร้านรวมเครื่องสำอางและสกินแคร์ (Winona / La Roche-Posay B5)",
+      "amap_url": "https://uri.amap.com/search?keyword=WOW%20COLOUR%20南京东路353号&city=310000"
+    },
+    {
+      "id": "new_sukiyaki",
+      "name": "New Sukiyaki",
+      "chinese_name": "牛New寿喜烧(南京东路店)",
+      "category": "food",
+      "days": [
+        4
+      ],
+      "address": "3F Mosaic Mall, 353 Nanjing East Rd., Huangpu District (南京东路353号悦荟广场3层)",
+      "lat": 31.2368,
+      "lng": 121.4835,
+      "notes": "บุฟเฟต์ชาบู/หม่าล่ารวมเบียร์ แนะนำกดคิวล่วงหน้าใน WeChat 45–60 นาที",
+      "amap_url": "https://uri.amap.com/search?keyword=牛New寿喜烧%20南京东路&city=310000"
+    },
+    {
+      "id": "nudake_huaihai",
+      "name": "NUDAKE (Huaihai Rd.)",
+      "chinese_name": "NUDAKE(HAUS NOWHERE淮海中路店)",
+      "category": "cafe",
+      "days": [
+        4
+      ],
+      "address": "798-812 Middle Huaihai Rd., Huangpu District (淮海中路798号)",
+      "lat": 31.2192,
+      "lng": 121.4615,
+      "notes": "คาเฟ่ขนมหวานสไตล์อาร์ตในตึก HAUS NOWHERE (Gentle Monster)",
+      "amap_url": "https://uri.amap.com/search?keyword=NUDAKE%20淮海中路&city=310000"
+    },
+    {
+      "id": "1933_old_millfun",
+      "name": "1933 Old Millfun",
+      "chinese_name": "1933老场坊",
+      "category": "landmark",
+      "days": [
+        5
+      ],
+      "address": "611 Liyang Rd. / 10 Shajing Rd., Hongkou District, Shanghai (溧阳路611号 / 沙泾路10号)",
+      "lat": 31.2546,
+      "lng": 121.4919,
+      "notes": "อดีตโรงฆ่าสัตว์เก่าสถาปัตยกรรมคอนกรีตสุดเท่ จุดถ่ายรูปยอดฮิตย่าน Hongkou",
+      "amap_url": "https://uri.amap.com/search?keyword=1933老场坊&city=310000"
+    },
+    {
+      "id": "jingan_joy_city",
+      "name": "Jing'an Joy City",
+      "chinese_name": "上海静安大悦城",
+      "category": "shopping",
+      "days": [
+        5
+      ],
+      "address": "166 Xizang North Rd., Jing'an District, Shanghai (西藏北路166号)",
+      "lat": 31.2437,
+      "lng": 121.4721,
+      "notes": "ห้างดังที่มีชิงช้าสวรรค์บนดาดฟ้า และโซนสินค้าอนิเมะ/Pop-up เยอะมาก",
+      "amap_url": "https://uri.amap.com/search?keyword=上海静安大悦城&city=310000"
+    },
+    {
+      "id": "ops_coffee",
+      "name": "O.P.S. Coffee",
+      "chinese_name": "O.P.S. CAFE",
+      "category": "cafe",
+      "days": [
+        5
+      ],
+      "address": "No. 1, Lane 177, Taiyuan Rd., Xuhui District (太原路177弄1号)",
+      "lat": 31.2072,
+      "lng": 121.4542,
+      "notes": "ร้านกาแฟ Signature ระดับตำนานของเซี่ยงไฮ้ คิวยาวแต่คุ้มค่า",
+      "amap_url": "https://uri.amap.com/search?keyword=O.P.S.%20CAFE%20太原路&city=310000"
+    },
+    {
+      "id": "pushing_coffee",
+      "name": "Pushing Coffee (กาแฟหมา)",
+      "chinese_name": "Pushing Coffee(茂名南路店)",
+      "category": "cafe",
+      "days": [
+        5
+      ],
+      "address": "137 Maoming South Rd., Huangpu District, Shanghai (茂名南路137号)",
+      "lat": 31.2178,
+      "lng": 121.4598,
+      "notes": "คาเฟ่สุดคิวท์ธีมน้องหมาบนถนน Maoming South Rd.",
+      "amap_url": "https://uri.amap.com/search?keyword=Pushing%20Coffee%20茂名南路137号&city=310000"
+    },
+    {
+      "id": "xintiandi",
+      "name": "Xintiandi",
+      "chinese_name": "上海新天地",
+      "category": "landmark",
+      "days": [
+        5
+      ],
+      "address": "181 Taicang Rd., Huangpu District, Shanghai (太仓路181号)",
+      "lat": 31.2198,
+      "lng": 121.4748,
+      "notes": "ย่านไลฟ์สไตล์ คาเฟ่ เบเกอรี่ และร้านอาหารสุดฮิป",
+      "amap_url": "https://uri.amap.com/search?keyword=上海新天地&city=310000"
+    },
+    {
+      "id": "ny_bagelus_museum",
+      "name": "New York Bagelus Museum",
+      "chinese_name": "纽约贝果博物馆(新天地店)",
+      "category": "cafe",
+      "days": [
+        5
+      ],
+      "address": "Xintiandi, Huangpu District, Shanghai (马当路245号新天地时尚)",
+      "lat": 31.2185,
+      "lng": 121.4742,
+      "notes": "ร้านเบเกิลสไตล์นิวยอร์กชื่อดังย่าน Xintiandi",
+      "amap_url": "https://uri.amap.com/search?keyword=纽约贝果博物馆%20新天地&city=310000"
+    },
+    {
+      "id": "butterful_creamorous",
+      "name": "Butterful & Creamorous",
+      "chinese_name": "黄油与面包(新天地店)",
+      "category": "cafe",
+      "days": [
+        5
+      ],
+      "address": "1F Xintiandi Style I, Lane 123 Xingye Rd., Huangpu District, Shanghai (黄浦区兴业路123弄6号楼新天地时尚I 1楼)",
+      "lat": 31.219,
+      "lng": 121.4751,
+      "notes": "ร้านเบเกอรี่ถุงสีเขียวชื่อดัง ครัวซองต์และทาร์ตอร่อยมาก",
+      "amap_url": "https://uri.amap.com/search?keyword=黄油与面包%20兴业路123弄&city=310000"
+    },
+    {
+      "id": "amam_lonbakery",
+      "name": "AMAM Lonbakery Town",
+      "chinese_name": "AMAM LONBAKERY TOWN(新天地店)",
+      "category": "cafe",
+      "days": [
+        5
+      ],
+      "address": "1F Xintiandi Style II, 245 Madang Rd., Huangpu District (马当路245号新天地时尚II 1楼)",
+      "lat": 31.2182,
+      "lng": 121.4745,
+      "notes": "เบเกอรี่สไตล์อังกฤษ สโคนและชินนามอนโรล เปิด 10:00–22:00 น.",
+      "amap_url": "https://uri.amap.com/search?keyword=AMAM%20LONBAKERY%20新天地&city=310000"
+    },
+    {
+      "id": "global_harbor",
+      "name": "Global Harbor",
+      "chinese_name": "上海环球港",
+      "category": "shopping",
+      "days": [
+        5
+      ],
+      "address": "3300 Zhongshan North Rd., Putuo District, Shanghai (中山北路3300号)",
+      "lat": 31.2325,
+      "lng": 121.4125,
+      "notes": "ห้างสรรพสินค้าขนาดใหญ่สไตล์ยุโรป ติด Metro สถานี Jinshajiang Rd. (มีร้าน More Yogurt)",
+      "amap_url": "https://uri.amap.com/search?keyword=上海环球港&city=310000"
+    },
+    {
+      "id": "more_yogurt",
+      "name": "More Yogurt",
+      "chinese_name": "茉酸奶(上海环球港店)",
+      "category": "cafe",
+      "days": [
+        5
+      ],
+      "address": "Global Harbor, 3300 Zhongshan North Rd., Shanghai",
+      "lat": 31.2325,
+      "lng": 121.4125,
+      "notes": "โยเกิร์ตปั่นอะโวคาโดชื่อดัง",
+      "amap_url": "https://uri.amap.com/search?keyword=茉酸奶%20环球港&city=310000"
+    },
+    {
+      "id": "shanghai_disneyland",
+      "name": "Shanghai Disneyland",
+      "chinese_name": "上海迪士尼度假区",
+      "category": "landmark",
+      "days": [
+        6
+      ],
+      "address": "Chuansha New Town, Pudong New Area, Shanghai (浦东新区川沙新镇)",
+      "lat": 31.1434,
+      "lng": 121.6579,
+      "notes": "เปิด 08:30–21:30 น. (จันทร์-พุธ) แนะนำกลับด้วย Metro สาย 11 หลังจบพลุ",
+      "amap_url": "https://uri.amap.com/search?keyword=上海迪士尼乐园&city=310000"
+    },
+    {
+      "id": "yuyuan_garden",
+      "name": "Yuyuan Garden & Old Street",
+      "chinese_name": "豫园 / 豫园老街",
+      "category": "landmark",
+      "days": [
+        7
+      ],
+      "address": "218 Anren St., Huangpu District, Shanghai (黄浦区安仁街218号)",
+      "lat": 31.2272,
+      "lng": 121.4921,
+      "notes": "สวนจีนโบราณ (เปิด อังคาร-อาทิตย์ 09:00–16:30 น.) และย่านเมืองเก่าช้อปของฝาก",
+      "amap_url": "https://uri.amap.com/search?keyword=豫园&city=310000"
+    },
+    {
+      "id": "lu_bo_lang",
+      "name": "Lu Bo Lang",
+      "chinese_name": "绿波廊(豫园店)",
+      "category": "food",
+      "days": [
+        7
+      ],
+      "address": "115 Yuyuan Old St., Huangpu District, Shanghai (豫园路115号)",
+      "lat": 31.227,
+      "lng": 121.4926,
+      "notes": "ร้านติ่มซำและเสี่ยวหลงเปาเก่าแก่ชื่อดังในย่าน Yuyuan",
+      "amap_url": "https://uri.amap.com/search?keyword=绿波廊%20豫园&city=310000"
+    },
+    {
+      "id": "bao_pastry",
+      "name": "Bao Pastry (鲍师傅)",
+      "chinese_name": "鲍师傅糕点(人民广场店)",
+      "category": "shopping",
+      "days": [
+        7
+      ],
+      "address": "28 Renmin Ave., Huangpu District, Shanghai (黄浦区人民大道28号)",
+      "lat": 31.2333,
+      "lng": 121.4735,
+      "notes": "ขนมปังไก่หยองสาหร่ายของฝากยอดฮิต",
+      "amap_url": "https://uri.amap.com/search?keyword=鲍师傅糕点%20人民大道28号&city=310000"
+    },
+    {
+      "id": "new_world_b2",
+      "name": "New World City (B2 Floor)",
+      "chinese_name": "上海新世界城",
+      "category": "shopping",
+      "days": [
+        7
+      ],
+      "address": "2-68 Nanjing West Rd., Huangpu District, Shanghai (南京西路2-68号)",
+      "lat": 31.2348,
+      "lng": 121.4735,
+      "notes": "ชั้น B2 รวมของกิน ขนม และของฝากราคาย่อมเยา ใกล้ Metro สถานี People's Square",
+      "amap_url": "https://uri.amap.com/search?keyword=上海新世界城&city=310000"
+    },
+    {
+      "id": "hot_max",
+      "name": "HotMaxx (好特卖)",
+      "chinese_name": "好特卖HotMaxx(新世界城店)",
+      "category": "shopping",
+      "days": [
+        7
+      ],
+      "address": "New World City, 2-68 Nanjing West Rd., Huangpu District, Shanghai (南京西路2-68号新世界城)",
+      "lat": 31.2351,
+      "lng": 121.4736,
+      "notes": "ร้านขายขนมและเครื่องดื่มลดราคา เหมาะเหมาของฝาก",
+      "amap_url": "https://uri.amap.com/search?keyword=好特卖%20新世界城&city=310000"
+    },
+    {
+      "id": "busy_for_you",
+      "name": "Busy for You (零食很忙)",
+      "chinese_name": "零食很忙",
+      "category": "shopping",
+      "days": [
+        7
+      ],
+      "address": "Multiple branches in Shanghai",
+      "lat": 31.234,
+      "lng": 121.474,
+      "notes": "ร้านขายส่งขนมจีน พุทราสอดไส้ชีส และขนมทานเล่นราคาประหยัด (หมายเหตุ: ย่านใจกลางเมืองอย่าง People's Square / Nanjing East Rd. มีสาขาน้อยมาก แนะนำเช็คสาขาใกล้สุดใน Amap หรือซื้อที่ HotMaxx / Laiyifen แทน)",
+      "amap_url": "https://uri.amap.com/search?keyword=零食很忙&city=310000"
+    }
+  ]
+}

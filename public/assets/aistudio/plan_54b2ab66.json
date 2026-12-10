@@ -1,0 +1,454 @@
+{
+  "locations_file": "locations.json",
+  "trip_overview": {
+    "title": "Shanghai Trip 2026 (Updated Final Plan)",
+    "dates": "2026-12-16 to 2026-12-22",
+    "total_days": 7,
+    "group_size_progression": {
+      "2026-12-16": 3,
+      "2026-12-17": "3 -> 5 (เพื่อน 2 คนมาสมทบช่วงบ่าย-เย็น)",
+      "2026-12-18_to_2026-12-22": 6
+    },
+    "accommodation": {
+      "place_id": "weiting_hotel",
+      "name": "Weiting Hotel",
+      "check_in": "หลัง 14:00 น. (ฝากกระเป๋าก่อนเวลาได้)",
+      "check_out": "ก่อน 12:00 น. (มีบริการรับฝากกระเป๋าฟรี)"
+    },
+    "flights": {
+      "inbound_group_1": {
+        "date": "2026-12-16",
+        "flight_number": "MU-8654 / FM-8654",
+        "arrival_airport": "PVG",
+        "arrival_time": "10:20"
+      },
+      "inbound_group_2": {
+        "date": "2026-12-17",
+        "flight_number": "MU-8608",
+        "arrival_airport": "PVG",
+        "arrival_time": "16:00"
+      },
+      "outbound_all": {
+        "date": "2026-12-22",
+        "flight_number": "MU-547",
+        "departure_airport": "PVG",
+        "departure_time": "21:05"
+      }
+    },
+    "anytime_drinks": [
+      {
+        "name": "Ah Ma Shou Zuo",
+        "note": "ชาอาม่า - แนะนำสั่งล่วงหน้าผ่าน WeChat Mini Program"
+      },
+      {
+        "name": "Hey Tea",
+        "note": "ชาผลไม้/ชานม มีหลายสาขา"
+      },
+      {
+        "name": "Manner Coffee",
+        "note": "กาแฟหลายสาขา ราคาดี"
+      }
+    ],
+    "general_tips": [
+      "กลุ่ม 6 คน แนะนำแยกเรียก Didi 2 คัน (3+3 คน) จะหารถง่ายและคล่องตัวกว่ารถ 6 ที่นั่ง",
+      "เตรียมแอป WeChat / Alipay สำหรับจ่ายเงิน เรียก Didi และกดคิวร้านอาหารล่วงหน้า",
+      "อากาศเดือนธันวาคมค่อนข้างหนาว เตรียมเสื้อกันหนาวให้พร้อม"
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2026-12-16",
+      "day_of_week": "พุธ",
+      "group_size": 3,
+      "theme": "เข้าเมือง • East Nanjing Rd. • The Bund • ตลาดคริสต์มาส",
+      "schedule": [
+        {
+          "time_slot": "เช้า-สาย",
+          "activities": [
+            "10:20 ถึงสนามบิน PVG เดินทางเข้าเมือง",
+            "ฝากกระเป๋า / เช็คอิน Weiting Hotel (เช็คอินได้หลัง 14:00)"
+          ],
+          "places": [
+            "Pudong International Airport (PVG)",
+            "Weiting Hotel (Quxi Rd.)"
+          ]
+        },
+        {
+          "time_slot": "เที่ยง",
+          "activities": [
+            "ทานรองท้อง / แวะดื่มกาแฟ"
+          ],
+          "places": [
+            "Captain George",
+            "Manner Coffee",
+            "Hey Tea"
+          ]
+        },
+        {
+          "time_slot": "บ่าย-เย็น",
+          "activities": [
+            "เดินเล่นชิลๆ ย่าน East Nanjing Rd. แวะซื้อชีสเค้ก Holiland",
+            "เดินเชื่อมต่อไป The Bund ชมวิวแม่น้ำหวงผู่",
+            "เดินเที่ยวตลาดคริสต์มาส Christkindlmarkt on the Bund"
+          ],
+          "places": [
+            "East Nanjing Road",
+            "Holiland",
+            "The Bund",
+            "Christkindlmarkt on the Bund"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "Captain George (กาแฟรองท้อง)",
+        "Shen Da Cheng (ขนมนุ่มๆ ดั้งเดิม)",
+        "ของทานเล่นในตลาดคริสต์มาส หรือมื้อเย็นใกล้ที่พัก"
+      ],
+      "shopping": [
+        "ของกินและของฝากย่าน East Nanjing Rd.",
+        "Holiland (ซื้อชีสเค้กทานเล่น)"
+      ],
+      "transport_and_tips": [
+        "Didi 1 คัน (รถ 4 ที่นั่ง) หรือ Metro เข้าเมือง (~1 ชม.)",
+        "เดินเชื่อม East Nanjing Rd. – The Bund ได้เลย ขากลับที่พักใช้ Didi 1 คัน"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-17",
+      "day_of_week": "พฤหัสฯ",
+      "group_size": "3 -> 5",
+      "theme": "เดินชิลโซน Xuhui (Wukang - Anfu - Taiyuan) • รวมตัว 5 คน",
+      "schedule": [
+        {
+          "time_slot": "เช้า-บ่าย",
+          "activities": [
+            "เดินชิลถ่ายรูปย่าน Wukang Rd. ทะลุ Anfu Rd. เชื่อมไปโซน Taiyuan Rd. (เขต Xuhui)",
+            "(หมายเหตุ: ย้าย O.P.S. Coffee ไปวันที่ 20 ธ.ค.)"
+          ],
+          "places": [
+            "Wukang Road",
+            "Anfu Road",
+            "Taiyuan Road",
+            "Xuhui District"
+          ]
+        },
+        {
+          "time_slot": "บ่าย",
+          "activities": [
+            "16:00 เพื่อนอีก 2 คนถึงสนามบิน PVG (MU-8608) นั่ง Metro เข้าเมือง (~1 ชม.)"
+          ],
+          "places": [
+            "Pudong International Airport (PVG)"
+          ]
+        },
+        {
+          "time_slot": "เย็น",
+          "activities": [
+            "นัดรวมตัวครบ 5 คน ทานมื้อเย็น"
+          ],
+          "places": [
+            "Ding Te Le Zhou"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "Captain George (สาขา Taiyuan Rd.)",
+        "Mahlkonig Dirty / CUBIC 3 (กาแฟ Dirty แก้ว -80°C ถึง -86°C)",
+        "RAC / Gathering Cafe / Harman Coffee",
+        "nunu donut (โดนัท)",
+        "pompi (ทีรามิสุ)",
+        "มื้อเย็น: Ding Te Le Zhou (โจ๊ก/บะหมี่ มิชลิน เปิด 24 ชม.)"
+      ],
+      "shopping": [
+        "Juisy Juisy (แฮนด์ครีมของฝากน่ารัก - หมายเหตุ: สาขาอยู่ที่ Gate M และ TX Huaihai)",
+        "To Summer (น้ำหอม)"
+      ],
+      "transport_and_tips": [
+        "เช้า-บ่าย (3 คน): Didi 1 คัน ลงถนนใหญ่ใกล้ Wukang/Anfu แล้วเดินเท้าต่อ (ในซอยรถติดและจุดจอดแคบ)",
+        "เพื่อน 2 คนนั่ง Metro เข้าเมือง",
+        "เย็น (5 คน): ใช้ Didi 2 คัน (หรือรถ 6 ที่นั่ง)"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-18",
+      "day_of_week": "ศุกร์",
+      "group_size": 6,
+      "theme": "ไหว้พระ Longhua • LONG MUSEUM • Qiantan • North Bund (สลับมาจากวันที่ 19)",
+      "schedule": [
+        {
+          "time_slot": "เช้า",
+          "activities": [
+            "ไหว้พระที่วัด Longhua Temple และทานอาหารเช้า"
+          ],
+          "places": [
+            "Longhua Temple",
+            "Xiao Taoyuan"
+          ]
+        },
+        {
+          "time_slot": "สาย",
+          "activities": [
+            "ชมงานศิลปะและสถาปัตยกรรมที่ LONG MUSEUM West Bund"
+          ],
+          "places": [
+            "LONG MUSEUM (West Bund)"
+          ]
+        },
+        {
+          "time_slot": "เที่ยง-บ่าย",
+          "activities": [
+            "ถ่ายรูปบันไดวนสีแดงที่ Qiantan Sifang City",
+            "เดินเล่นช้อปปิ้งและแวะคาเฟ่โซน Gate M"
+          ],
+          "places": [
+            "Qiantan Sifang City",
+            "Gate M"
+          ]
+        },
+        {
+          "time_slot": "เย็น",
+          "activities": [
+            "ถ่ายรูปสกายไลน์ริมน้ำฝั่ง North Bund Greenland, Rock Bund และ The Bund City Hall Plaza"
+          ],
+          "places": [
+            "North Bund Greenland",
+            "Rock Bund",
+            "The Bund City Hall Plaza"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "เช้า: Xiao Taoyuan (ปาท่องโก๋ น้ำเต้าหู้ บะหมี่)",
+        "เที่ยง-บ่าย: คาเฟ่/ร้านอาหารโซน Gate M หรือ Qiantan, Manner Coffee",
+        "เย็น: Xie San Bao (บะหมี่มันปู) หรือ Fei Da Chu / Fei Fei Da Shu (หมูผัดพริกหยวก)"
+      ],
+      "shopping": [
+        "ร้านไลฟ์สไตล์และแฟชั่นโซน Gate M (มีร้าน Juisy Juisy ที่ตึก 8 ชั้น 2)"
+      ],
+      "transport_and_tips": [
+        "Didi 2 คัน (3+3 คน) วิ่งย้ายโซนเลียบแม่น้ำฝั่งตะวันตกไป Qiantan",
+        "ช่วง 17:30–19:30 ถ้ารถติดหรือเรียก 2 คันรอนานให้สลับนั่ง Metro",
+        "ร้านมื้อเย็นยอดฮิตควรกดคิวล่วงหน้าในแอปหรือ WeChat"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-12-19",
+      "day_of_week": "เสาร์",
+      "group_size": 6,
+      "theme": "Natural History Museum • West Nanjing Rd. • ช้อป Arc'teryx • New Sukiyaki (สลับมาจากวันที่ 18)",
+      "schedule": [
+        {
+          "time_slot": "เช้า",
+          "activities": [
+            "ต้อนรับน้องจาก Zhoushan สมทบครบทีม 6 คน และทานมื้อเช้า"
+          ],
+          "places": [
+            "Dong Tai Xiang"
+          ]
+        },
+        {
+          "time_slot": "สาย",
+          "activities": [
+            "เข้าชม Shanghai Natural History Museum (ช่วงสาย, จองตั๋วล่วงหน้า)"
+          ],
+          "places": [
+            "Shanghai Natural History Museum"
+          ]
+        },
+        {
+          "time_slot": "เที่ยง-บ่าย",
+          "activities": [
+            "เดินเล่นถ่ายรูปย่าน West Nanjing Rd. และ Zhang Yuan",
+            "ช้อปปิ้ง Arc'teryx Global Flagship และสกินแคร์"
+          ],
+          "places": [
+            "West Nanjing Road",
+            "Zhang Yuan",
+            "Arc'teryx Global Flagship"
+          ]
+        },
+        {
+          "time_slot": "เย็น",
+          "activities": [
+            "เดินตลาดคริสต์มาส Christkindlmarkt on the Bund ชมวิวยามค่ำคืน",
+            "ทานบุฟเฟต์หม่าล่า New Sukiyaki และตบท้ายขนมหวาน Nudake"
+          ],
+          "places": [
+            "Christkindlmarkt on the Bund",
+            "New Sukiyaki",
+            "Nudake (Huaihai Rd.)"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "เช้า: Dong Tai Xiang (เกี๊ยวน้ำ / เกี๊ยวปิ้ง)",
+        "เที่ยง-บ่าย: Lai Lai Xiaolong (บะหมี่มันปู), Metal Hands (กาแฟ), Ah Ma Shou Zuo (ชาอาม่า)",
+        "เย็น: New Sukiyaki (บุฟเฟต์หม่าล่ารวมเบียร์)",
+        "ของหวาน: Nudake (Huaihai Rd.)"
+      ],
+      "shopping": [
+        "Arc'teryx Global Flagship (Arc'teryx Museum)",
+        "สกินแคร์ Winona / La-Roche B5 Emulsion (ในร้าน WOW COLOUR)",
+        "ชา Ah Ma Shou Zuo (กดสั่งล่วงหน้าใน WeChat)"
+      ],
+      "transport_and_tips": [
+        "ครบ 6 คนใช้ Didi 2 คัน (3+3 คน) สำหรับย้ายจุดหลัก",
+        "เลียบถนน Nanjing สลับเดิน / Metro 1–2 สถานี เลี่ยงรถติดและไฟแดงถี่",
+        "New Sukiyaki ควรกดคิวล่วงหน้าใน WeChat / Dazhong Dianping 45–60 นาที"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-20",
+      "day_of_week": "อาทิตย์",
+      "group_size": 6,
+      "theme": "1933 Old Millfun • Jing'an Joy City • O.P.S. Coffee • รูท Maoming-Xintiandi • Global Harbor",
+      "schedule": [
+        {
+          "time_slot": "เช้า-สาย",
+          "activities": [
+            "ถ่ายรูปตึกคอนกรีต 1933 Old Millfun (ย่าน Hongkou)",
+            "เดินเล่นช้อปปิ้ง Jing'an Joy City"
+          ],
+          "places": [
+            "1933 Old Millfun",
+            "Jing'an Joy City"
+          ]
+        },
+        {
+          "time_slot": "บ่าย",
+          "activities": [
+            "แวะ O.P.S. Coffee (ย้ายมาจากวันที่ 17)",
+            "รูทเดินต่อเนื่อง: Maoming Rd. > Pushing Coffee > Huaihai Rd. > Xintiandi"
+          ],
+          "places": [
+            "O.P.S. Coffee",
+            "Maoming Road",
+            "Pushing Coffee",
+            "Huaihai Road",
+            "Xintiandi"
+          ]
+        },
+        {
+          "time_slot": "เย็น",
+          "activities": [
+            "เดินช้อปปิ้งห้าง Global Harbor และทาน More Yogurt (คืนตามแพลน Excel)"
+          ],
+          "places": [
+            "Global Harbor",
+            "More Yogurt"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "เช้า: Pancake House (แพนเค้กกรอบแป้งบางไส้คาว)",
+        "บ่าย: O.P.S. Coffee (คิวสาย/บ่าย), Pushing Coffee (กาแฟหมา), New York Bagelus Museum, Butterful & Creamorous, AMAM Lonbakery",
+        "เย็น: More Yogurt และมื้อเย็นที่ห้าง Global Harbor (หรือโซน Xintiandi/ใกล้ที่พัก)"
+      ],
+      "shopping": [
+        "Jing'an Joy City",
+        "ร้านแฟชั่นและของน่ารักตลอดแนว Maoming – Huaihai – Xintiandi (แวะ Juisy Juisy ที่ TX Huaihai ได้)",
+        "ห้าง Global Harbor"
+      ],
+      "transport_and_tips": [
+        "เช้า: Didi 2 คัน (3+3 คน) ไป 1933 Old Millfun / Jing'an Joy City",
+        "บ่าย: เดินเชื่อมกันตลอดแนว Maoming > Huaihai > Xintiandi ไม่ต้องเรียก Didi ย่อย",
+        "เย็น: นั่ง Metro ไปห้าง Global Harbor (ลงสถานี Jinshajiang Rd.) ขากลับที่พักใช้ Didi 2 คัน"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-12-21",
+      "day_of_week": "จันทร์",
+      "group_size": 6,
+      "theme": "เต็มวัน Shanghai Disneyland",
+      "schedule": [
+        {
+          "time_slot": "เช้า-ค่ำ (เต็มวัน)",
+          "activities": [
+            "เที่ยวเต็มวัน Shanghai Disneyland เล่นเครื่องเล่น ถ่ายรูป และชมขบวนพาเหรด",
+            "ปิดท้ายวันด้วยการชมการแสดงพลุหน้าปราสาท"
+          ],
+          "places": [
+            "Shanghai Disneyland"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "อาหารและเครื่องดื่มในปาร์คตามสะดวก",
+        "เมนูแนะนำในปาร์ค: ปลาต้ม @Disneyland"
+      ],
+      "shopping": [
+        "ของที่ระลึกน่ารักๆ ภายในปาร์ค Disney"
+      ],
+      "transport_and_tips": [
+        "ขาไป: Didi 2 คัน (3+3 คน) หรือ Metro สาย 11",
+        "ขากลับหลังดูพลุ: แนะนำ Metro สาย 11 เป็นหลัก",
+        "เลี่ยงเรียก Didi หน้าปาร์คหลังจบพลุ เพราะคนออกพร้อมกันมหาศาล เรียกยากและรอนาน"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-22",
+      "day_of_week": "อังคาร",
+      "group_size": 6,
+      "theme": "เมืองเก่า Yuyuan • ช้อปของฝากวันสุดท้าย • บินกลับไทย",
+      "schedule": [
+        {
+          "time_slot": "เช้า-สาย",
+          "activities": [
+            "เดินเล่นเมืองเก่า Yuyuan Old Street / Yuyuan Garden",
+            "ก่อน 12:00: กลับมาเช็คเอาต์และฝากกระเป๋าที่โรงแรม"
+          ],
+          "places": [
+            "Yuyuan Old Street",
+            "Yuyuan Garden",
+            "Weiting Hotel"
+          ]
+        },
+        {
+          "time_slot": "บ่าย",
+          "activities": [
+            "เก็บตกซื้อของฝากหิ้วกลับไทย"
+          ],
+          "places": [
+            "Bao Pastry (鲍师傅)",
+            "Holiland (好利来)",
+            "New World B2 Floor",
+            "Hot Max",
+            "Busy for You"
+          ]
+        },
+        {
+          "time_slot": "เย็น",
+          "activities": [
+            "17:00 รับกระเป๋าที่โรงแรม เดินทางไปสนามบิน PVG",
+            "21:05 ขึ้นเครื่องไฟลต์ MU-547 บินกลับไทย"
+          ],
+          "places": [
+            "Weiting Hotel",
+            "Pudong International Airport (PVG)"
+          ]
+        }
+      ],
+      "food_and_cafes": [
+        "เช้า-สาย: Lu Bo Lang (เสี่ยวหลงเปา ย่าน Yuyuan)",
+        "เที่ยง-บ่าย: เก็บตกของอร่อยและทานรองท้องก่อนขึ้นเครื่อง"
+      ],
+      "shopping": [
+        "Bao Pastry (鲍师傅 - ขนมปังไก่หยอง)",
+        "Holiland (好利来 - ชีสเค้ก/ขนมของฝากดัง)",
+        "New World B2 / Hot Max / Busy for You (พุทราชิส & ขนมราคาย่อมเยา)"
+      ],
+      "transport_and_tips": [
+        "เช้า: เดินเท้าหรือ Didi 2 คันในเขต Huangpu",
+        "เย็นไป PVG: Didi 2 คัน (3+3 คน) พร้อมกระเป๋า หากรถติดหนักช่วงเย็นให้สลับ Metro สาย 2 หรือ Maglev",
+        "เผื่อเวลาเดินทางและเช็คอินสำหรับไฟลต์ MU-547 เวลา 21:05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Shanghai Trip 2026",
+  "description": "Interactive Travel Map Website สำหรับทริป Shanghai Trip 2026 (16–22 ธ.ค. 2026) พร้อมเส้นทางรายวัน พิกัดจริง การ์ดแท็กซี่ภาษาจีน และปุ่มนำทางในจีน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
